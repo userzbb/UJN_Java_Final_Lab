@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/convolutiondemo.tsx","./src/components/fftanalyzer.tsx","./src/components/filterdemo.tsx","./src/components/samplingdemo.tsx","./src/components/signalgenerator.tsx","./src/pages/homepage.tsx","./src/pages/knowledgepage.tsx"],"version":"5.9.3"}

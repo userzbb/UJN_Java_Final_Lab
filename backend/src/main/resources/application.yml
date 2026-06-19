@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: dsp-backend
+  profiles:
+    active: dev
+
+server:
+  port: 8088
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true

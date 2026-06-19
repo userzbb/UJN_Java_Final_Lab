@@ -1,0 +1,20 @@
+# 分发环境 - H2 内嵌数据库 (MySQL 兼容模式)
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/dsp_db;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  h2:
+    console:
+      enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  sql:
+    init:
+      mode: never

@@ -1,0 +1,28 @@
+# === Build outputs ===
+backend/target/
+frontend/dist/
+frontend/node_modules/
+frontend/src-tauri/target/
+gui-admin/target/
+
+# === Tauri ===
+# 打包时 build.rs 自动复制 jar 到此目录，不入库
+frontend/src-tauri/resources/
+
+# === H2 内嵌数据库 ===
+**/data/dsp_db.mv.db
+**/data/dsp_db.trace.db
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Playwright MCP 临时文件 ===
+.playwright-mcp/

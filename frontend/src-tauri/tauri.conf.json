@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nicegui-dev/nicegui-tauri/tauri-v2/tooling/cli/schema.json",
+  "productName": "DSP 教学平台",
+  "version": "1.0.0",
+  "identifier": "com.dsp.teaching",
+  "build": {
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "DSP 交互式教学平台",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 900,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "resources": [
+      "resources/dsp-backend-1.0.0.jar"
+    ]
+  },
+  "plugins": {
+    "shell": {}
+  }
+}
